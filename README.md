@@ -19,10 +19,34 @@
 		</tr>
 		<tr>
 			<td align="center">
-				<a href="#"><img src="/resources/icons/projects/page.png" width="40" alt="P.A.G.E Icon"></a>
+				<a href="#"><img src="/resources/icons/projects/estoque-ia.png" width="40" alt="Estoque IA Icon"></a>
 			</td>
-			<td align="left"><a href="#">P.A.G.E.</a> · <sub>Repositório privado</sub></td></td>
-			<td align="center"><a href="#"><img src="https://skills.syvixor.com/api/icons?i=rust,tauri,typescript,vite&perline=2&radius=40" height="60" alt="Rust, Tauri, Typescript, Vite"></a></td>
+			<td align="left"><a href="https://jophoz.github.io/estoque-ia.html">Estoque Logístico</a> · <sub>Repositório privado</sub></td>
+			<td align="center"><img src="https://skills.syvixor.com/api/icons?i=python,fastapi,postgresql,sqlalchemy,docker&perline=3&radius=40" height="60" alt="Skill Icons" /></td>
+			<td align="center">🚧 Em desenvolvimento</td>
+		</tr>
+		<tr>
+			<td align="center">
+				<a href="#"><img src="/resources/icons/projects/EstudioAstroCatLab.png" width="40" alt="AstroCat Lab Icon"></a>
+			</td>
+			<td align="left"><a href="https://www.youtube.com/@AstroCatLab">Estúdio AstroCat Lab</a> · <sub>Repositório privado</sub></td></td>
+			<td align="center"><a href="#"><img src="" height="60" alt=""></a></td>
+			<td align="center">✅ Concluído</td>
+		</tr>
+		<tr>
+			<td align="center">
+				<a href="#"><img src="/resources/icons/projects/EstudioDesnexo.png" width="40" alt="AstroCat Lab Icon"></a>
+			</td>
+			<td align="left"><a href="">Estúdio Desnexo</a> · <sub>Repositório privado</sub></td></td>
+			<td align="center"><a href="#"><img src="" height="60" alt=""></a></td>
+			<td align="center">✅ Concluído</td>
+		</tr>
+		<tr>
+			<td align="center">
+				<a href="#"><img src="/resources/icons/projects/EstudioInstitutoCeletivo.png" width="40" alt="AstroCat Lab Icon"></a>
+			</td>
+			<td align="left"><a href="">Estúdio Instituto Celetivo</a> · <sub>Repositório privado</sub></td></td>
+			<td align="center"><a href="#"><img src="" height="60" alt=""></a></td>
 			<td align="center">✅ Concluído</td>
 		</tr>
 		<tr>
@@ -35,6 +59,14 @@
 		</tr>
 		<tr>
 			<td align="center">
+				<a href="#"><img src="/resources/icons/projects/generative-playground.png" width="40" alt="Generative Playground Icon"></a>
+			</td>
+			<td align="left"><a href="https://jophoz.github.io/Generative-Playground/">Generative Playground</a> ·  <sub><a href="https://github.com/jophoz/Generative-Playground">Repositório</a></sub></td>
+			<td align="center"><a href="#"><img src="https://skills.syvixor.com/api/icons?i=html,css3,javascript&radius=40" height="30" alt="HTML, CSS e JavaScript"></a></td>
+			<td align="center">✅ Concluído</td>
+		</tr>
+		<tr>
+			<td align="center">
 				<a href="#"><img src="/resources/icons/projects/cameraia.png" width="40" alt="Detecção de Pessoas Icon"></a>
 			</td>
 			<td align="left"><a href="https://jophoz.github.io/security-cam.html">HumanTrack</a> · <sub>Repositório privado</sub></td>
@@ -43,27 +75,19 @@
 		</tr>
 		<tr>
 			<td align="center">
-				<a href="#"><img src="/resources/icons/projects/estoque-ia.png" width="40" alt="Estoque IA Icon"></a>
+				<a href="#"><img src="/resources/icons/projects/page.png" width="40" alt="P.A.G.E. Icon"></a>
 			</td>
-			<td align="left"><a href="https://jophoz.github.io/estoque-ia.html">Estoque Logístico</a> · <sub>Repositório privado</sub></td>
-			<td align="center"><img src="https://skills.syvixor.com/api/icons?i=python,fastapi,postgresql,sqlalchemy,docker&perline=3&radius=40" height="60" alt="Skill Icons" /></td>
-			<td align="center">🚧 Em desenvolvimento</td>
+			<td align="left"><a href="https://apps.microsoft.com/detail/9mvlvnpdmwdj">P.A.G.E.</a> · <sub>Repositório privado</sub></td></td>
+			<td align="center"><a href="#"><img src="https://skills.syvixor.com/api/icons?i=rust,tauri,typescript,vite&perline=2&radius=40" height="60" alt="Rust, Tauri, Typescript, Vite"></a></td>
+			<td align="center">✅ Concluído</td>
 		</tr>
 		<tr>
 			<td align="center">
-				<a href="#"><img src="/resources/icons/projects/vitrinecursos.png" width="40" alt="Vitrine de Cursos Icon"></a>
+				<a href="#"><img src="/resources/icons/projects/InstitutoCeletivo.png" width="40" alt="Vitrine de Cursos Icon"></a>
 			</td>
-			<td align="left"><a href="https://jophoz.github.io/vitrine-de-cursos.html">Vitrine de Cursos</a> · <sub>Repositório privado</sub></td>
+			<td align="left"><a href="https://www.institutoceletivo.com.br/">Instituto Celetivo</a> · <sub>Repositório privado</sub></td>
 			<td align="center"><img src="https://skills.syvixor.com/api/icons?i=html,css3,javascript,nodejs,reactjs,postgresql&perline=3&radius=40" height="60" alt="HTML, CSS, JavaScript, Node.js, React e PostgreSQL"></td>
 			<td align="center">🧪 Protótipo concluído</td>
-		</tr>
-		<tr>
-			<td align="center">
-				<a href="#"><img src="/resources/icons/projects/generative-playground.png" width="40" alt="Generative Playground Icon"></a>
-			</td>
-			<td align="left"><a href="https://jophoz.github.io/Generative-Playground/">Generative Playground</a> ·  <sub><a href="https://github.com/jophoz/Generative-Playground">Repositório</a></sub></td>
-			<td align="center"><a href="#"><img src="https://skills.syvixor.com/api/icons?i=html,css3,javascript&radius=40" height="30" alt="HTML, CSS e JavaScript"></a></td>
-			<td align="center">✅ Concluído</td>
 		</tr>
 	</table>
 	<!--Jogos-->
