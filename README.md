@@ -23,25 +23,23 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%">
-<a href="https://jophoz.github.io/estoque-ia.html"><img src="resources/readme/icons/estoque-ia.png" width="80" alt="Ícone de Estoque Logístico"></a><br>
+<td align="center" valign="top" width="33%">
+<a href="https://jophoz.github.io/estoque-ia.html"><img src="resources/readme/icons/estoque-ia.svg" width="80" alt="Ícone de Estoque Logístico"></a><br>
 <a href="https://jophoz.github.io/estoque-ia.html"><b>Estoque Logístico</b></a><br>
 <br>
 <img src="https://skills.syvixor.com/api/icons?i=python,fastapi,postgresql,sqlalchemy,docker&radius=40" height="28" alt="Python, FastAPI, PostgreSQL, SQLAlchemy e Docker"><br>
 <img src="https://img.shields.io/badge/Em_desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"><br>
 <sub>🔒 Repositório privado</sub>
 </td>
-<td align="center" valign="top" width="50%">
-<a href="https://jophoz.github.io/security-cam.html"><img src="resources/readme/icons/cameraia.png" width="80" alt="Ícone de HumanTrack"></a><br>
+<td align="center" valign="top" width="33%">
+<a href="https://jophoz.github.io/security-cam.html"><img src="resources/readme/icons/cameraia.svg" width="80" alt="Ícone de HumanTrack"></a><br>
 <a href="https://jophoz.github.io/security-cam.html"><b>HumanTrack</b></a><br>
 <br>
 <img src="https://skills.syvixor.com/api/icons?i=python,opencv,yolo,docker&radius=40" height="28" alt="Python, OpenCV, YOLO e Docker"><br>
 <img src="https://img.shields.io/badge/Prot%C3%B3tipo_conclu%C3%ADdo-8957e5?style=flat-square" alt="Protótipo concluído"><br>
 <sub>🔒 Repositório privado</sub>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <a href="https://apps.microsoft.com/detail/9mvlvnpdmwdj"><img src="resources/readme/icons/page.png" width="80" alt="Ícone de P.A.G.E."></a><br>
 <a href="https://apps.microsoft.com/detail/9mvlvnpdmwdj"><b>P.A.G.E.</b></a><br>
 <br>
@@ -49,25 +47,25 @@
 <img src="https://img.shields.io/badge/Conclu%C3%ADdo-2ea043?style=flat-square" alt="Concluído"><br>
 <sub>🔒 Repositório privado</sub>
 </td>
-<td align="center" valign="top" width="50%">
-<a href="https://jophoz.github.io/gameshelf.html"><img src="resources/readme/icons/gameshelf.png" width="80" alt="Ícone de GameShelf"></a><br>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://jophoz.github.io/gameshelf.html"><img src="resources/readme/icons/gameshelf.svg" width="80" alt="Ícone de GameShelf"></a><br>
 <a href="https://jophoz.github.io/gameshelf.html"><b>GameShelf</b></a><br>
 <br>
 <img src="https://skills.syvixor.com/api/icons?i=html,css3,javascript&radius=40" height="28" alt="HTML, CSS e JavaScript"><br>
 <img src="https://img.shields.io/badge/Em_desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"><br>
 <sub>🔒 Repositório privado</sub>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<a href="https://jophoz.github.io/Generative-Playground/"><img src="resources/readme/icons/generative-playground.png" width="80" alt="Ícone de Generative Playground"></a><br>
+<td align="center" valign="top" width="33%">
+<a href="https://jophoz.github.io/Generative-Playground/"><img src="resources/readme/icons/generative-playground.svg" width="80" alt="Ícone de Generative Playground"></a><br>
 <a href="https://jophoz.github.io/Generative-Playground/"><b>Generative Playground</b></a><br>
 <br>
 <img src="https://skills.syvixor.com/api/icons?i=html,css3,javascript&radius=40" height="28" alt="HTML, CSS e JavaScript"><br>
 <img src="https://img.shields.io/badge/Conclu%C3%ADdo-2ea043?style=flat-square" alt="Concluído"><br>
 <sub><a href="https://github.com/jophoz/Generative-Playground">📂 Repositório</a></sub>
 </td>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <a href="https://www.institutoceletivo.com.br/"><img src="resources/readme/icons/InstitutoCeletivo.png" width="80" alt="Ícone de Instituto Celetivo"></a><br>
 <a href="https://www.institutoceletivo.com.br/"><b>Instituto Celetivo</b></a><br>
 <br>
@@ -77,7 +75,7 @@
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <img src="resources/readme/icons/nfse.svg" width="80" alt="Ícone de Emissor de NFS-e"><br>
 <b>Emissor de NFS-e</b><br>
 <br>
@@ -85,7 +83,7 @@
 <img src="https://img.shields.io/badge/Em_desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"><br>
 <sub>🔒 Repositório privado</sub>
 </td>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <img src="resources/readme/icons/painel.svg" width="80" alt="Ícone de Painel de Orçamentos"><br>
 <b>Painel de Orçamentos</b><br>
 <br>
@@ -93,9 +91,7 @@
 <img src="https://img.shields.io/badge/Em_desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"><br>
 <sub>🔒 Repositório privado</sub>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
+<td align="center" valign="top" width="33%">
 <a href="https://github.com/jophoz/SortLab"><img src="resources/readme/icons/sortlab.svg" width="80" alt="Ícone de SortLab"></a><br>
 <a href="https://github.com/jophoz/SortLab"><b>SortLab</b></a><br>
 <br>
@@ -103,7 +99,9 @@
 <img src="https://img.shields.io/badge/Em_desenvolvimento-d29922?style=flat-square" alt="Em desenvolvimento"><br>
 <sub><a href="https://github.com/jophoz/SortLab">📂 Repositório</a></sub>
 </td>
-<td align="center" valign="top" width="50%">
+</tr>
+<tr>
+<td align="center" valign="top" colspan="3">
 <a href="https://github.com/jophoz/office-pdf"><img src="resources/readme/icons/office-pdf.svg" width="80" alt="Ícone de office-pdf"></a><br>
 <a href="https://github.com/jophoz/office-pdf"><b>office-pdf</b></a><br>
 <br>
@@ -156,7 +154,7 @@
 <sub><a href="https://github.com/jophoz/Dark-Depths">📂 Repositório</a></sub>
 </td>
 <td align="center" valign="top" width="33%">
-<img src="resources/readme/icons/DD-godot.png" width="80" alt="Ícone de Into the Depths"><br>
+<img src="resources/readme/icons/DD-godot.svg" width="80" alt="Ícone de Into the Depths"><br>
 <b>Into the Depths</b><br>
 <br>
 <img src="https://skills.syvixor.com/api/icons?i=godot&radius=40" height="28" alt="Godot"><br>
